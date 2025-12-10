@@ -158,7 +158,7 @@ def main():
 
         st.write(f"Current price: **${price:.2f}**")
 
-        if iv_mode == "Manual IV %\" and manual_iv_pct:
+        if iv_mode == "Manual IV %" and manual_iv_pct:
             iv_annual = manual_iv_pct / 100.0
             st.write(f"Using manual IV: {manual_iv_pct:.1f}%")
         else:
